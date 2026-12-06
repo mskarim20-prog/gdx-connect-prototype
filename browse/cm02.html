@@ -23,6 +23,13 @@ p,li{color:var(--text)}
 .crumbs{color:var(--mute);font-size:14px;margin-bottom:6px}
 .sid{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.02em;color:#ffb4b4}
 figure{margin:20px 0;padding:0;text-align:center}
+/* tall pages: a phone-sized frame whose content scrolls (touch swipe, wheel, drag) while header and home indicator stay fixed */
+.tallbox{position:relative;width:530px;max-width:100%;aspect-ratio:530/1024;margin:0 auto;border-radius:24px;overflow:hidden;background:#050c1c;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line)}
+.tallbox .bgl,.tallbox .fxl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;border:0;border-radius:0;box-shadow:none}
+.tallbox .sc{position:absolute;left:0;right:0;bottom:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%)}
+.tallbox .sc::-webkit-scrollbar{display:none}
+.tallbox .sc img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
 figure img{width:min(530px,100%);height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line);background:#050c1c}
 figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .section{margin:32px 0}
@@ -44,20 +51,19 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 <p class="crumbs"><a href="index.html">الفهرس</a> · <a href="index.html#camera">تفاصيل الكاميرا</a></p>
 <nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cm01.html">السابق: cm01 — تفاصيل الكاميرا — المدخل</a></span><span>·</span> <span><a href="cm03.html">التالي: cm03 — تفاصيل الكاميرا — المخزن (غير متّصلة)</a></span></nav>
 <h1><span class="sid">cm02</span> — تفاصيل الكاميرا — الصندوق</h1>
-<p>تفاصيل كاميرا الصندوق: بث مباشر وإعدادات الكاميرا (نفس أعلى cs01).</p>
+<p>تفاصيل كاميرا الصندوق: بث مباشر وإعدادات الكاميرا (نفس أعلى cs01). صفحة واحدة طويلة تتمرّر.</p>
 <figure>
-<img src="screens/cm02.jpg" width="530" height="1024" alt="شاشة cm02 — تفاصيل الكاميرا — الصندوق">
+<div class="tallbox"><img class="bgl" src="screens/_bg.jpg" alt=""><div class="sc" style="top:7.422%"><img src="screens/cm02-c.webp" width="530" height="2144" alt="شاشة cm02 — تفاصيل الكاميرا — الصندوق"></div><img class="fxl" src="screens/cm02-f.webp" alt=""></div>
 <figcaption>
-صورة الشاشة (530×1024). الرابط المباشر:
-<a href="https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/cm02.jpg">https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/cm02.jpg</a>
+صفحة طويلة: مرّر داخل الإطار (باللمس أو بعجلة الفأرة) لرؤية باقي المحتوى — الرأس ومؤشر الشاشة ثابتان. صورة الجزء العلوي (530×1024): <a href="https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/cm02.jpg">https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/cm02.jpg</a>
 </figcaption>
 </figure>
 <h2>ماذا يظهر على الشاشة</h2>
-<p>تفاصيل كاميرا الصندوق: بث مباشر وإعدادات الكاميرا (نفس أعلى cs01).</p>
+<p>تفاصيل كاميرا الصندوق: بث مباشر وإعدادات الكاميرا (نفس أعلى cs01). صفحة واحدة طويلة تتمرّر.</p>
 <p class="mute">هذا موكاب واجهة لـ GDX Connect. البيانات والأرقام المعروضة أمثلة فقط (مثل أرقام تسلسلية مموّهة)، وليست حسابًا أو جهازًا حقيقيًا.</p>
 <h2>الانتقالات من هذه الشاشة</h2>
 <ul class="hs">
-<li>رجوع<span class="tag">رجوع</span> → <a href="dv01.html"><code>dv01</code> — الكاميرات — جهاز واحد</a></li><li>المزيد — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>تمرير للأسفل → <a href="cs02.html"><code>cs02</code> — إعدادات الكاميرا — متابعة</a></li><li>ملء الشاشة — المشاهدة المباشرة → <a href="lv01.html"><code>lv01</code> — المشاهدة المباشرة — عرض 4</a></li><li>ملء الشاشة → <a href="lv01.html"><code>lv01</code> — المشاهدة المباشرة — عرض 4</a></li><li>التسجيلات → <a href="pb01.html"><code>pb01</code> — التسجيلات — الشاشة الرئيسية (تكبير 24 ساعة)</a></li><li>لقطة — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>تشغيل الصوت — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>بلّغ قارديكس → <a href="a5.html"><code>a5</code> — المساعدة والدعم</a></li><li>إعدادات الصورة → <a href="cs04.html"><code>cs04</code> — إعدادات الصورة</a></li>
+<li>رجوع<span class="tag">رجوع</span> → <a href="dv01.html"><code>dv01</code> — الكاميرات — جهاز واحد</a></li><li>المزيد — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>ملء الشاشة — المشاهدة المباشرة → <a href="lv01.html"><code>lv01</code> — المشاهدة المباشرة — عرض 4</a></li><li>التسجيلات → <a href="pb01.html"><code>pb01</code> — التسجيلات — الشاشة الرئيسية (تكبير 24 ساعة)</a></li><li>لقطة — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>تشغيل الصوت — لا ينتقل إلى شاشة أخرى (عرض فقط).</li><li>بلّغ قارديكس → <a href="a5.html"><code>a5</code> — المساعدة والدعم</a></li><li>إعدادات الصورة → <a href="cs04.html"><code>cs04</code> — إعدادات الصورة</a></li><li>كشف الحركة → <a href="cs05.html"><code>cs05</code> — كشف الحركة</a></li>
 </ul>
 <nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cm01.html">السابق: cm01 — تفاصيل الكاميرا — المدخل</a></span><span>·</span> <span><a href="cm03.html">التالي: cm03 — تفاصيل الكاميرا — المخزن (غير متّصلة)</a></span></nav>
 

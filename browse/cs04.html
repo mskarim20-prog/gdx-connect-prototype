@@ -23,6 +23,13 @@ p,li{color:var(--text)}
 .crumbs{color:var(--mute);font-size:14px;margin-bottom:6px}
 .sid{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.02em;color:#ffb4b4}
 figure{margin:20px 0;padding:0;text-align:center}
+/* tall pages: a phone-sized frame whose content scrolls (touch swipe, wheel, drag) while header and home indicator stay fixed */
+.tallbox{position:relative;width:530px;max-width:100%;aspect-ratio:530/1024;margin:0 auto;border-radius:24px;overflow:hidden;background:#050c1c;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line)}
+.tallbox .bgl,.tallbox .fxl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;border:0;border-radius:0;box-shadow:none}
+.tallbox .sc{position:absolute;left:0;right:0;bottom:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%)}
+.tallbox .sc::-webkit-scrollbar{display:none}
+.tallbox .sc img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
 figure img{width:min(530px,100%);height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line);background:#050c1c}
 figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .section{margin:32px 0}
@@ -42,7 +49,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 <body>
 
 <p class="crumbs"><a href="index.html">الفهرس</a> · <a href="index.html#camera">تفاصيل الكاميرا</a></p>
-<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cs03.html">السابق: cs03 — إعدادات الكاميرا — الخصوصية والنظام</a></span><span>·</span> <span><a href="cs05.html">التالي: cs05 — كشف الحركة</a></span></nav>
+<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cm06.html">السابق: cm06 — تفاصيل الكاميرا — كاميرا IP (غير متّصلة)</a></span><span>·</span> <span><a href="cs05.html">التالي: cs05 — كشف الحركة</a></span></nav>
 <h1><span class="sid">cs04</span> — إعدادات الصورة</h1>
 <p>إعدادات صورة الكاميرا: السطوع والتباين والحدة والتشبع.</p>
 <figure>
@@ -59,7 +66,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 <ul class="hs">
 <li>رجوع<span class="tag">رجوع</span> → <a href="cm02.html"><code>cm02</code> — تفاصيل الكاميرا — الصندوق</a></li>
 </ul>
-<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cs03.html">السابق: cs03 — إعدادات الكاميرا — الخصوصية والنظام</a></span><span>·</span> <span><a href="cs05.html">التالي: cs05 — كشف الحركة</a></span></nav>
+<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#camera">قسم: تفاصيل الكاميرا</a></span><span>·</span> <span><a href="cm06.html">السابق: cm06 — تفاصيل الكاميرا — كاميرا IP (غير متّصلة)</a></span><span>·</span> <span><a href="cs05.html">التالي: cs05 — كشف الحركة</a></span></nav>
 
 <footer>
 <p>موكاب واجهة لـ GDX Connect — بيانات مثال فقط. نسخة ثابتة بلا جافاسكربت، قابلة للزحف والتصفح عبر روابط عادية.</p>
