@@ -23,6 +23,13 @@ p,li{color:var(--text)}
 .crumbs{color:var(--mute);font-size:14px;margin-bottom:6px}
 .sid{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.02em;color:#ffb4b4}
 figure{margin:20px 0;padding:0;text-align:center}
+/* tall pages: a phone-sized frame whose content scrolls (touch swipe, wheel, drag) while header and home indicator stay fixed */
+.tallbox{position:relative;width:530px;max-width:100%;aspect-ratio:530/1024;margin:0 auto;border-radius:24px;overflow:hidden;background:#050c1c;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line)}
+.tallbox .bgl,.tallbox .fxl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;border:0;border-radius:0;box-shadow:none}
+.tallbox .sc{position:absolute;left:0;right:0;bottom:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 34px),transparent 100%)}
+.tallbox .sc::-webkit-scrollbar{display:none}
+.tallbox .sc img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
 figure img{width:min(530px,100%);height:auto;border-radius:24px;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--line);background:#050c1c}
 figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .section{margin:32px 0}
@@ -42,24 +49,23 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 <body>
 
 <p class="crumbs"><a href="index.html">الفهرس</a> · <a href="index.html#devset">إعدادات الجهاز</a></p>
-<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#devset">قسم: إعدادات الجهاز</a></span><span>·</span> <span><a href="rs03.html">السابق: rs03 — إعدادات جهاز التسجيل — النظام</a></span><span>·</span> <span><a href="rs05.html">التالي: rs05 — إعدادات جهاز NVR — متابعة</a></span></nav>
+<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#devset">قسم: إعدادات الجهاز</a></span><span>·</span> <span><a href="rs01.html">السابق: rs01 — إعدادات جهاز التسجيل</a></span><span>·</span> <span><a href="rs07.html">التالي: rs07 — إعدادات الجهاز — غير متّصل</a></span></nav>
 <h1><span class="sid">rs04</span> — إعدادات جهاز NVR</h1>
-<p>إعدادات جهاز NVR المتّصل.</p>
+<p>إعدادات جهاز NVR المتّصل. صفحة واحدة طويلة تتمرّر.</p>
 <figure>
-<img src="screens/rs04.jpg" width="530" height="1024" alt="شاشة rs04 — إعدادات جهاز NVR">
+<div class="tallbox"><img class="bgl" src="screens/_bg.jpg" alt=""><div class="sc" style="top:8.594%"><img src="screens/rs04-c.webp" width="530" height="1989" alt="شاشة rs04 — إعدادات جهاز NVR"></div><img class="fxl" src="screens/rs04-f.webp" alt=""></div>
 <figcaption>
-صورة الشاشة (530×1024). الرابط المباشر:
-<a href="https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/rs04.jpg">https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/rs04.jpg</a>
+صفحة طويلة: مرّر داخل الإطار (باللمس أو بعجلة الفأرة) لرؤية باقي المحتوى — الرأس ومؤشر الشاشة ثابتان. صورة الجزء العلوي (530×1024): <a href="https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/rs04.jpg">https://mskarim20-prog.github.io/gdx-connect-prototype/browse/screens/rs04.jpg</a>
 </figcaption>
 </figure>
 <h2>ماذا يظهر على الشاشة</h2>
-<p>إعدادات جهاز NVR المتّصل.</p>
+<p>إعدادات جهاز NVR المتّصل. صفحة واحدة طويلة تتمرّر.</p>
 <p class="mute">هذا موكاب واجهة لـ GDX Connect. البيانات والأرقام المعروضة أمثلة فقط (مثل أرقام تسلسلية مموّهة)، وليست حسابًا أو جهازًا حقيقيًا.</p>
 <h2>الانتقالات من هذه الشاشة</h2>
 <ul class="hs">
-<li>رجوع<span class="tag">رجوع</span> → <a href="dv14.html"><code>dv14</code> — الكاميرات — جهاز NVR · غير مسلّح</a></li><li>تمرير للأسفل<span class="tag">استبدال</span> → <a href="rs05.html"><code>rs05</code> — إعدادات جهاز NVR — متابعة</a></li><li>اسم الجهاز<span class="tag">ورقة</span> → <a href="d7.html"><code>d7</code> — تعديل اسم الجهاز</a></li><li>الموقع<span class="tag">ورقة</span> → <a href="d7.html"><code>d7</code> — تعديل اسم الجهاز</a></li><li>القنوات والكاميرات → <a href="d2.html"><code>d2</code> — الكاميرات</a></li><li>برمجة التسجيل → <a href="d5.html"><code>d5</code> — التسجيل</a></li><li>القرص الصلب → <a href="d5.html"><code>d5</code> — التسجيل</a></li><li>التنبيهات والإشعارات → <a href="d4.html"><code>d4</code> — إشعارات الجهاز</a></li>
+<li>رجوع<span class="tag">رجوع</span> → <a href="dv14.html"><code>dv14</code> — الكاميرات — جهاز NVR · غير مسلّح</a></li><li>اسم الجهاز<span class="tag">ورقة</span> → <a href="d7.html"><code>d7</code> — تعديل اسم الجهاز</a></li><li>الموقع<span class="tag">ورقة</span> → <a href="d7.html"><code>d7</code> — تعديل اسم الجهاز</a></li><li>القنوات والكاميرات → <a href="d2.html"><code>d2</code> — الكاميرات</a></li><li>برمجة التسجيل → <a href="d5.html"><code>d5</code> — التسجيل</a></li><li>القرص الصلب → <a href="d5.html"><code>d5</code> — التسجيل</a></li><li>التنبيهات والإشعارات → <a href="d4.html"><code>d4</code> — إشعارات الجهاز</a></li><li>قارديكس والتقنيون → <a href="a5.html"><code>a5</code> — المساعدة والدعم</a></li><li>حذف الجهاز<span class="tag">ورقة</span> → <a href="rs09.html"><code>rs09</code> — تأكيد حذف الجهاز</a></li>
 </ul>
-<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#devset">قسم: إعدادات الجهاز</a></span><span>·</span> <span><a href="rs03.html">السابق: rs03 — إعدادات جهاز التسجيل — النظام</a></span><span>·</span> <span><a href="rs05.html">التالي: rs05 — إعدادات جهاز NVR — متابعة</a></span></nav>
+<nav class="nav"><span><a href="index.html">الفهرس</a></span><span>·</span> <span><a href="index.html#devset">قسم: إعدادات الجهاز</a></span><span>·</span> <span><a href="rs01.html">السابق: rs01 — إعدادات جهاز التسجيل</a></span><span>·</span> <span><a href="rs07.html">التالي: rs07 — إعدادات الجهاز — غير متّصل</a></span></nav>
 
 <footer>
 <p>موكاب واجهة لـ GDX Connect — بيانات مثال فقط. نسخة ثابتة بلا جافاسكربت، قابلة للزحف والتصفح عبر روابط عادية.</p>
