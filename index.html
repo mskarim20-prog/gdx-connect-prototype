@@ -107,7 +107,7 @@ function el(id){
   const d=document.createElement('div'); d.className='scr'; d.dataset.id=id;
   const t=s.tall;
   if(!t){
-    const img=document.createElement('img'); img.src=src(s.img); img.alt=s.title; img.draggable=false; d.appendChild(img);
+    const img=document.createElement('img'); img.src=src(s.img); if(!s.img.startsWith('data:')) img.onerror=()=>flashHint('تعذّر تحميل صورة الشاشة — افتح النسخة الكاملة index.html'); img.alt=s.title; img.draggable=false; d.appendChild(img);
     (s.hotspots||[]).forEach((h,i)=>d.appendChild(mkhs(h,i)));
     if(s.navh){ const o=document.createElement('img'); o.className='navh'; o.src=src(s.navh.img); o.style.top=s.navh.y+'px'; o.draggable=false; d.appendChild(o); d._navh=o; }
     if(s.tickh){ const t=document.createElement('div'); t.className='tkh'; const k=s.tickh; Object.assign(t.style,{left:k.x+'px',top:k.y+'px',width:k.w+'px',height:k.h+'px',background:k.bg,display:'none'}); d.appendChild(t); d._tkh=t; d._tkn=k.base; }
