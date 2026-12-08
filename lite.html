@@ -83,8 +83,14 @@ const IMGBASE=(()=>{ if(location.hostname!=='htmlpreview.github.io') return '';
   u=u.replace('//github.com/','//raw.githubusercontent.com/').replace('/blob/','/');
   return u.slice(0,u.lastIndexOf('/')+1); })();
 function src(u){ return (!u || u.startsWith('data:')) ? u : IMGBASE+u; }
+const _blob=new Map();
+function blobURL(u){ if(!_blob.has(u)){ const p=fetch(IMGBASE+u,{mode:'cors',credentials:'omit'}).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.blob(); })
+  .then(b=>URL.createObjectURL(b.type.startsWith('image/')?b:new Blob([b],{type:/\.jpe?g$/.test(u)?'image/jpeg':'image/webp'})));
+  p.catch(()=>_blob.delete(u)); _blob.set(u,p); } return _blob.get(u); }
+function setSrc(img,u){ if(!u || u.startsWith('data:') || !IMGBASE){ img.src=src(u); return; }
+  blobURL(u).then(x=>{ img.src=x; }, ()=>{ blobURL(u).then(x=>{ img.src=x; }, ()=>{ img.src=IMGBASE+u; }); }); }
 const _pf=new Set();
-function prefetch(id){ const s=S[id]; if(!s) return; [s.img, s.navh&&s.navh.img, s.tall&&s.tall.c, s.tall&&s.tall.f].forEach(u=>{ if(u && !u.startsWith('data:') && !_pf.has(u)){ _pf.add(u); const i=new Image(); i.src=src(u); } }); }
+function prefetch(id){ const s=S[id]; if(!s) return; [s.img, s.navh&&s.navh.img, s.tall&&s.tall.c, s.tall&&s.tall.f].forEach(u=>{ if(u && !u.startsWith('data:') && !_pf.has(u)){ _pf.add(u); if(IMGBASE) blobURL(u).catch(()=>{}); else { const i=new Image(); i.src=src(u); } } }); }
 let W=530,H=1024, webMode=false;
 function setMode(web){ if(web===webMode) return false; webMode=web; W=web?1280:530; H=web?800:1024; phone.style.width=W+'px'; phone.style.height=H+'px'; phone.style.marginLeft=(-W/2)+'px'; phone.style.marginTop=(-H/2)+'px'; phone.classList.toggle('web',web); fit(); return true; }
 const phone=document.getElementById('phone');
@@ -109,19 +115,19 @@ function el(id){
   const d=document.createElement('div'); d.className='scr'; d.dataset.id=id;
   const t=s.tall;
   if(!t){
-    const img=document.createElement('img'); img.src=src(s.img); if(!s.img.startsWith('data:')) img.onerror=()=>flashHint('تعذّر تحميل صورة الشاشة — افتح النسخة الكاملة index.html'); img.alt=s.title; img.draggable=false; d.appendChild(img);
+    const img=document.createElement('img'); setSrc(img,s.img); if(!s.img.startsWith('data:')) img.onerror=()=>flashHint('تعذّر تحميل صورة الشاشة — افتح النسخة الكاملة index.html'); img.alt=s.title; img.draggable=false; d.appendChild(img);
     (s.hotspots||[]).forEach((h,i)=>d.appendChild(mkhs(h,i)));
-    if(s.navh){ const o=document.createElement('img'); o.className='navh'; o.src=src(s.navh.img); o.style.top=s.navh.y+'px'; o.draggable=false; d.appendChild(o); d._navh=o; }
+    if(s.navh){ const o=document.createElement('img'); o.className='navh'; setSrc(o,s.navh.img); o.style.top=s.navh.y+'px'; o.draggable=false; d.appendChild(o); d._navh=o; }
     if(s.tickh){ const t=document.createElement('div'); t.className='tkh'; const k=s.tickh; Object.assign(t.style,{left:k.x+'px',top:k.y+'px',width:k.w+'px',height:k.h+'px',background:k.bg,display:'none'}); d.appendChild(t); d._tkh=t; d._tkn=k.base; }
     return d;
   }
   d.classList.add('tallscr');
-  const bg=document.createElement('img'); bg.className='bgl'; bg.src=src(DATA.bg); bg.draggable=false; d.appendChild(bg);
+  const bg=document.createElement('img'); bg.className='bgl'; setSrc(bg,DATA.bg); bg.draggable=false; d.appendChild(bg);
   const sc=document.createElement('div'); sc.className='sc'; sc.style.top=t.top+'px';
   const tl=document.createElement('div'); tl.className='tl'; tl.style.height=t.h+'px';
-  const ci=document.createElement('img'); ci.src=src(t.c); ci.alt=s.title; ci.draggable=false; ci.width=530; ci.height=t.h; tl.appendChild(ci);
+  const ci=document.createElement('img'); setSrc(ci,t.c); ci.alt=s.title; ci.draggable=false; ci.width=530; ci.height=t.h; tl.appendChild(ci);
   sc.appendChild(tl); d.appendChild(sc); d._sc=sc;
-  const fx=document.createElement('img'); fx.className='fxl'; fx.src=src(t.f); fx.draggable=false; d.appendChild(fx);
+  const fx=document.createElement('img'); fx.className='fxl'; setSrc(fx,t.f); fx.draggable=false; d.appendChild(fx);
   // scrolling hotspots live in the tall layer (tall-image coordinates); the rest are fixed
   (s.hotspots||[]).forEach((h,i)=>{ const b=mkhs(h,i); (h.s?tl:d).appendChild(b); });
   return d;
@@ -301,13 +307,14 @@ document.getElementById('menuClose').onclick=closeMenu;
 menu.addEventListener('click',e=>{ if(e.target===menu) closeMenu(); });
 document.getElementById('tgHot').onclick=toggleHot;
 document.getElementById('restart').onclick=()=>{ stack=[]; show(DATA.start,'fade'); closeMenu(); };
+const thumbIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ thumbIO.unobserve(e.target); setSrc(e.target.querySelector('img'),e.target._u); } }),{root:document.getElementById('list'),rootMargin:'400px'}):{observe:m=>setSrc(m.querySelector('img'),m._u),unobserve(){}};
 (function buildMenu(){
   const list=document.getElementById('list');
   DATA.flows.forEach(f=>{
     const t=document.createElement('div'); t.className='grpT'; t.textContent=f.title; list.appendChild(t);
     DATA.screens.filter(s=>s.flow===f.id).forEach(s=>{
       const m=document.createElement('div'); m.className='mi'; m.dataset.id=s.id;
-      m.innerHTML=`<img loading="lazy" src="${src(s.img)}"><div class="t">${s.title}</div><div class="id">${s.id}</div>`;
+      m.innerHTML=`<img loading="lazy" ${IMGBASE?'':'src="'+src(s.img)+'"'}><div class="t">${s.title}</div><div class="id">${s.id}</div>`; if(IMGBASE){ m._u=s.img; thumbIO.observe(m); }
       m.onclick=()=>{ stack=[]; show(s.id,'fade'); closeMenu(); };
       list.appendChild(m);
     });
