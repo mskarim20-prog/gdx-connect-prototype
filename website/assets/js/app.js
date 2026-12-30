@@ -34,7 +34,7 @@
     <header class="site-header">
       <div class="container site-header__inner">
         <a href="index.html" class="brand-link" aria-label="GDX-Connect">
-          <img src="assets/brand/gdx-logo-dark.svg" alt="GDX-Connect" width="176" height="28">
+          <img src="assets/brand/gdx-official-logo.svg" alt="GDX-Connect" width="231" height="44">
         </a>
         <nav class="primary-nav" aria-label="Primary">
           <a href="features.html" class="nav-link" ${page === "features.html" ? 'aria-current="page"' : ""} data-i18n="nav_app">التطبيق</a>
@@ -83,7 +83,7 @@
         <div class="footer-grid">
           <div>
             <a href="index.html" class="brand-link" aria-label="GDX-Connect">
-              <img src="assets/brand/gdx-logo-dark.svg" alt="GDX-Connect" width="164" height="26" loading="lazy">
+              <img src="assets/brand/gdx-official-logo.svg" alt="GDX-Connect" width="231" height="44" loading="lazy">
             </a>
             <p class="footer-desc" data-i18n="ft_tagline">تطبيق لربط كاميرات المراقبة وأنظمة الإنذار المتوافقة بواجهة واضحة ومقروءة.</p>
           </div>
@@ -171,6 +171,23 @@
     if (codeEl) codeEl.textContent = dict._code;
     document.querySelectorAll("[data-set-lang]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-set-lang") === activeLang);
+    });
+
+    // Keep each clause and its own punctuation together in the Arabic hero title.
+    document.querySelectorAll('.hero__title[data-i18n="hero_h1"]').forEach((el) => {
+      if (activeLang !== "ar") return;
+      const text = dict.hero_h1;
+      const split = text.indexOf("،");
+      if (split < 0) return;
+      el.textContent = "";
+      [text.slice(0, split + 1), text.slice(split + 1).trim()].forEach((part, i) => {
+        if (i) el.appendChild(document.createTextNode(" "));
+        const span = document.createElement("span");
+        span.className = "hero__clause";
+        span.dir = "rtl";
+        span.textContent = part;
+        el.appendChild(span);
+      });
     });
 
     if (dict._dir === "rtl") isolateLatin(document.body);
