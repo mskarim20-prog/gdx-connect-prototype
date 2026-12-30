@@ -4,91 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>اطلب عرضاً حياً وتواصل معنا | GDX-Connect</title>
-  <link rel="icon" type="image/svg+xml" href="assets/brand/gdx-shield.svg">
-  <link rel="icon" type="image/png" href="assets/brand/gdx-shield.png">
+  <title>اطلب عرضًا حيًا | GDX-Connect</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/gdx-icon-dark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-title-key="con_page_title">
   <div id="siteHeaderMount"></div>
-  <main>
+  <main id="main">
     <section class="page-hero">
       <div class="container">
-        <div class="hero__eyebrow"><span class="hero__eyebrow-dot"></span><span data-i18n="nav_contact">تواصل معنا</span></div>
-        <h1 class="page-hero__title" data-i18n="con_h1">اطلب عرضاً حياً على تجهيزاتك</h1>
-        <p class="page-hero__desc" data-i18n="con_sub">أرسل موديل جهاز التسجيل أو نوع الإنذار وسنخبرك بالتوافق ونرتّب لك عرضاً عملياً.</p>
+        <span class="eyebrow eyebrow--alarm"><span class="dot-red"></span><span data-i18n="demo_eyebrow">طلب عرض حي</span></span>
+        <h1 class="page-hero__title" data-i18n="con_h1">اطلب عرضًا حيًا على تجهيزاتك</h1>
+        <p class="page-hero__desc" data-i18n="con_sub">أرسل موديل جهاز التسجيل أو نظام الإنذار وسنراجع التوافق ونرتّب لك عرضًا حيًا.</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container">
-        <div class="spotlight-grid" style="align-items:start">
-          <div style="display:flex;flex-direction:column;gap:18px">
-            <div class="info-card">
-              <div class="info-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
-              <h3 class="info-card__title" data-i18n="ft_contact_t">التواصل الرسمي</h3>
-              <p class="info-card__desc"><a href="mailto:gdxconnect.dz@gmail.com" style="color:var(--white);direction:ltr;display:inline-block">gdxconnect.dz@gmail.com</a></p>
-            </div>
-            <div class="info-card">
-              <div class="info-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-              <h3 class="info-card__title" data-i18n="ct_presence_t">التواجد الميداني</h3>
-              <p class="info-card__desc" data-i18n="ct_presence_d">فرق فحص التوافق والعرض الحي متوفرة في الجزائر العاصمة وولاية الوادي.</p>
-            </div>
-            <div class="info-card">
-              <div class="info-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-              <h3 class="info-card__title" data-i18n="ct_safety_t">ملاحظة أمان مهمة</h3>
-              <p class="info-card__desc" data-i18n="ct_safety_d">لا تشارك أبداً كلمات مرور مسجّلك أو بيانات دخولك عبر نماذج الإنترنت — يكفينا اسم الماركة والموديل فقط.</p>
-            </div>
+      <div class="container demo-grid">
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div class="card">
+            <h2 class="card__title" data-i18n="ft_col_contact">التواصل الرسمي</h2>
+            <p class="card__desc"><a href="mailto:gdxconnect.dz@gmail.com" dir="ltr" class="ltr-iso" style="color:#fff;font-weight:600">gdxconnect.dz@gmail.com</a></p>
           </div>
-
-          <form class="form-card" data-demo-form>
-            <div class="form-grid">
-              <div class="form-group">
-                <label class="form-label" data-i18n="form_name">الاسم الكامل</label>
-                <input type="text" class="form-control" required placeholder="الاسم واللقب" data-i18n-placeholder="ph_name">
-              </div>
-              <div class="form-group">
-                <label class="form-label" data-i18n="form_wilaya">الولاية</label>
-                <select class="form-control">
-                  <option data-i18n="opt_algiers">الجزائر العاصمة</option>
-                  <option data-i18n="opt_eloued">الوادي</option>
-                  <option data-i18n="opt_other">ولاية أخرى</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label class="form-label" data-i18n="form_type">نوع المكان</label>
-                <select class="form-control">
-                  <option data-i18n="opt_shop">محل تجاري + مخزن</option>
-                  <option data-i18n="opt_home">منزل / فيلا</option>
-                  <option data-i18n="opt_wh">مستودع / ورشة</option>
-                  <option data-i18n="opt_office">مكتب / شركة</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label class="form-label" data-i18n="form_device">ماركة وموديل المسجّل / الإنذار</label>
-                <input type="text" class="form-control" required placeholder="مثال: Dahua XVR5108 / Apollo" data-i18n-placeholder="ph_device">
-              </div>
-              <div class="form-group form-group--full">
-                <label class="form-label" data-i18n="form_msg">تفاصيل إضافية (اختياري)</label>
-                <textarea class="form-control" rows="4" placeholder="عدد الكاميرات أو المواقع، هل يوجد نظام إنذار..." data-i18n-placeholder="ph_msg"></textarea>
-              </div>
-            </div>
-            <div style="margin-top:22px">
-              <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال الطلب (معاينة تجريبية)</button>
-            </div>
-            <p class="form-notice" data-i18n="form_demo_note">ملاحظة: هذا النموذج للتجربة التصميمية فقط ولا يرسل أي بيانات عبر الإنترنت.</p>
-            <div class="form-feedback" data-i18n="form_demo_ok">تم تسجيل المعاينة بنجاح (وضع تصميمي تجريبي — لم تُرسل أي بيانات فعلية). للتواصل الرسمي المباشر: gdxconnect.dz@gmail.com</div>
-          </form>
+          <div class="card">
+            <h2 class="card__title" data-i18n="ct_presence_t">التواجد الميداني</h2>
+            <p class="card__desc" data-i18n="ct_presence_d">فحص التوافق والعرض الحي متاحان مبدئياً في الجزائر العاصمة وولاية الوادي.</p>
+          </div>
+          <div class="card">
+            <h2 class="card__title" data-i18n="ct_safety_t">ملاحظة أمان</h2>
+            <p class="card__desc" data-i18n="ct_safety_d">لا ترسل كلمات مرور المسجّل أو بيانات الدخول عبر الإنترنت — يكفي اسم الماركة والموديل.</p>
+          </div>
         </div>
+        
+          <form class="form-card" data-lead-form="contact" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="contact-name" data-i18n="form_name">الاسم</label>
+                <input class="form-input" id="contact-name" name="name" type="text" required autocomplete="name" placeholder="الاسم الكامل" data-i18n-placeholder="form_name_ph">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="contact-phone" data-i18n="form_phone">الهاتف</label>
+                <input class="form-input" id="contact-phone" name="phone" type="tel" required autocomplete="tel" placeholder="مثال: 05XX XX XX XX" data-i18n-placeholder="form_phone_ph">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="contact-wilaya" data-i18n="form_wilaya">الولاية</label>
+                <select class="form-input" id="contact-wilaya" name="wilaya">
+                  <option value="الجزائر العاصمة" data-i18n="form_wilaya_algiers">الجزائر العاصمة</option>
+                  <option value="الوادي" data-i18n="form_wilaya_eloued">الوادي</option>
+                  <option value="ولاية أخرى" data-i18n="form_wilaya_other">ولاية أخرى</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="contact-equip" data-i18n="form_equip">نوع التجهيز أو الموديل (اختياري)</label>
+                <input class="form-input" id="contact-equip" name="equipment" type="text" placeholder="مثال: Dahua XVR أو نظام إنذار" data-i18n-placeholder="form_equip_ph">
+              </div>
+            </div>
+            <div style="margin-top:20px">
+              <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال طلب العرض الحي</button>
+            </div>
+            <p class="form-note" data-i18n="demo_safety">لا تشارك كلمات مرور المسجّل أو بيانات الدخول في النموذج — يكفي اسم الماركة والموديل فقط.</p>
+            <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+          </form>
       </div>
     </section>
   </main>
-
   <div id="siteFooterMount"></div>
-  <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

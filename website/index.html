@@ -4,295 +4,306 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>GDX-Connect — الحماية الذكية في الجزائر</title>
-  <link rel="icon" type="image/svg+xml" href="assets/brand/gdx-shield.svg">
-  <link rel="icon" type="image/png" href="assets/brand/gdx-shield.png">
+  <title>GDX-Connect — كاميراتك وإنذارك في تطبيق واحد</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/gdx-icon-dark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body data-title-key="home_title_tag">
+<body data-title-key="home_title">
   <div id="siteHeaderMount"></div>
 
-  <main>
-    <!-- SECTION 1: HERO (Mirrors Ajax "RULE YOUR SPACE") -->
+  <main id="main">
+    <!-- 1. HERO (FIRST SCREEN) -->
     <section class="hero">
-      <div class="container">
-        <div class="hero__eyebrow">
-          <span class="hero__eyebrow-dot"></span>
-          <span data-i18n="hero_eyebrow">العسّاس — تطبيق أمني جزائري</span>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow eyebrow--alarm"><span class="dot-red"></span><span data-i18n="hero_eyebrow">العسّاس · تنبيه مرتبط بالكاميرا</span></span>
+          <h1 class="hero__title" data-i18n="hero_h1">كي يرنّ العسّاس، تشوف واش صرا.</h1>
+          <p class="hero__desc" data-i18n="hero_desc">اربط كاميراتك وإنذارك في تطبيق واحد. عند رصد حدث من جهاز متوافق، يوصلك تنبيه يفتح الكاميرا المعنية.</p>
+          <div class="hero__actions">
+            <a href="contact.html" class="btn btn-primary" data-i18n="hero_cta_primary">اطلب عرضًا على تجهيزاتك</a>
+            <a href="#alassas" class="btn btn-secondary" data-i18n="hero_cta_secondary">شوف كيف يخدم العسّاس</a>
+          </div>
         </div>
-        <h1 class="hero__title" data-i18n="hero_h1">سيطر على مكانك</h1>
-        <p class="hero__subtitle" data-i18n="hero_sub">كاميرات المراقبة وأنظمة الإنذار في تطبيق واحد يليق بك — مكالمة فيديو فورية عند أي تسلّل، بلا فتح بورتات وبلا جهاز إضافي.</p>
-        <div class="hero__actions">
-          <a href="contact.html" class="btn btn-primary" data-i18n="hero_cta">اطلب عرضاً على تجهيزاتك</a>
-          <a href="features.html" class="btn btn-outline" data-i18n="hero_cta_sec">استكشف التطبيق</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 2: 4-CARD ASYMMETRIC BENTO GRID (1:1 Ajax Hero Grid) -->
-    <section class="bento-section">
-      <div class="container">
-        <div class="bento-grid">
-          <a href="features.html#alassas" class="bento-card bento-card--tall-start">
-            <img src="assets/img/hero-alassas.jpg" alt="Al-Assas Intrusion Protection" class="bento-card__img">
-            <div class="bento-card__scrim"></div>
-            <span class="bento-card__badge"><span class="pulse-dot"></span><span data-i18n="bento_1_badge">ميزة العسّاس</span></span>
-            <div class="bento-card__footer">
-              <div>
-                <h2 class="bento-card__title" data-i18n="bento_1_title">العسّاس — مكالمة فيديو</h2>
-                <p class="bento-card__sub" data-i18n="bento_1_sub">مكالمة فيديو فورية باسم الكاميرا</p>
-              </div>
-              <span class="circle-arrow" aria-hidden="true"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></span>
-            </div>
-          </a>
-
-          <a href="features.html#cctv" class="bento-card bento-card--mid-top">
-            <img src="assets/img/hero-cctv.jpg" alt="Live Video Surveillance" class="bento-card__img">
-            <div class="bento-card__scrim"></div>
-            <div class="bento-card__footer">
-              <div>
-                <h2 class="bento-card__title" data-i18n="bento_2_title">المراقبة بالفيديو</h2>
-                <p class="bento-card__sub" data-i18n="bento_2_sub">بث مباشر وتسجيلات من مسجّلك</p>
-              </div>
-              <span class="circle-arrow" aria-hidden="true"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></span>
-            </div>
-          </a>
-
-          <a href="features.html#roles" class="bento-card bento-card--mid-bot">
-            <img src="assets/img/hero-roles.jpg" alt="Family & Team Roles" class="bento-card__img">
-            <div class="bento-card__scrim"></div>
-            <div class="bento-card__footer">
-              <div>
-                <h2 class="bento-card__title" data-i18n="bento_3_title">صلاحيات العائلة والفريق</h2>
-                <p class="bento-card__sub" data-i18n="bento_3_sub">مالك، مسيّر، مشاهد، وتقني</p>
-              </div>
-              <span class="circle-arrow" aria-hidden="true"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></span>
-            </div>
-          </a>
-
-          <a href="features.html#alarm" class="bento-card bento-card--tall-end">
-            <img src="assets/img/hero-alarm.jpg" alt="Apollo Alarm Systems" class="bento-card__img">
-            <div class="bento-card__scrim"></div>
-            <div class="bento-card__footer">
-              <div>
-                <h2 class="bento-card__title" data-i18n="bento_4_title">إدارة أنظمة الإنذار</h2>
-                <p class="bento-card__sub" data-i18n="bento_4_sub">تسليح وتنبيهات مرتبطة بالكاميرا</p>
-              </div>
-              <span class="circle-arrow" aria-hidden="true"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></span>
-            </div>
-          </a>
+        <div class="hero__visual">
+          <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+          <div class="phone-frame">
+            <img src="assets/screens/app-alert.webp" alt="معاينة واجهة التطبيق — تنبيه العسّاس لكاميرا المدخل" width="560" height="1148" fetchpriority="high">
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: INTERACTIVE SPOTLIGHT (Mirrors Ajax "Latest news" Split Panel) -->
-    <section class="section reveal">
+    <!-- 2. AL-ASSAS (3-STEP SCENARIO) -->
+    <section class="section section--alt" id="alassas">
       <div class="container">
         <div class="section__head">
-          <h2 class="section__title" data-i18n="spot_h2">قدرات GDX-Connect الذكية</h2>
-          <p class="section__desc" data-i18n="spot_sub">هندسة موحّدة تجمع المراقبة بالفيديو، الإنذار الفوري، والاتصال الآمن بلا تعقيد شبكي.</p>
+          <span class="eyebrow eyebrow--alarm"><span class="dot-red"></span><span data-i18n="alassas_eyebrow">سيناريو العسّاس</span></span>
+          <h2 class="section__title" data-i18n="alassas_h2">من الحدث إلى الكاميرا في ثلاث خطوات واضحة</h2>
+          <p class="section__desc" data-i18n="alassas_desc">عندما يرصد جهاز متوافق حركة أو إنذارًا، ينتقل المسار مباشرة من التنبيه إلى الكاميرا المرتبطة بالموقع.</p>
         </div>
 
-        <div class="spotlight-grid">
-          <div class="spotlight-stage">
-            <!-- Slide 1: Al-Assas -->
-            <div class="spotlight-slide active">
-              <div class="alassas-stage">
-                <div class="phone-mini">
-                  <img src="assets/screens/app-live.png" alt="GDX-Connect Al-Assas Live View">
-                </div>
-                <div class="alassas-callout">
-                  <span class="alassas-pill"><span class="pulse-dot"></span><span data-i18n="alassas_pill">مكالمة واردة · العسّاس نشط</span></span>
-                  <ul class="alassas-steps">
-                    <li><span class="step-num">1</span><span data-i18n="alassas_s1">الكاميرا المسلّحة ترصد حركة في المحيط</span></li>
-                    <li><span class="step-num">2</span><span data-i18n="alassas_s2">مكالمة فيديو فورية باسم الكاميرا والموقع</span></li>
-                    <li><span class="step-num">3</span><span data-i18n="alassas_s3">تحويل تلقائي للعائلة عند عدم الرد</span></li>
-                  </ul>
-                </div>
-              </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__top">
+              <span class="step-num">01</span>
+              <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
             </div>
-            <!-- Slide 2: Zero Port Forwarding -->
-            <div class="spotlight-slide">
-              <img src="assets/img/spotlight-dvr.jpg" alt="DVR Auto Connect" class="cover-img">
-              <div class="spotlight-slide__overlay">
-                <span data-i18n="spot_ov_2">توافق مع مسجّلات Dahua · Hikvision · Uniview بلا فتح منافذ</span>
-              </div>
-            </div>
-            <!-- Slide 3: Unified CCTV + Alarm -->
-            <div class="spotlight-slide">
-              <div class="alassas-stage">
-                <div class="phone-mini">
-                  <img src="assets/screens/app-alarm.png" alt="GDX-Connect Apollo Alarm">
-                </div>
-                <div class="alassas-callout">
-                  <span class="alassas-pill"><span>Apollo + CCTV</span></span>
-                  <p style="margin:0;font-size:14px;color:#e4e4e7;line-height:1.6" data-i18n="spot_ov_3">تسليح وفك تسليح لوحة Apollo وفتح الكاميرا المرتبطة بلمسة</p>
-                </div>
-              </div>
-            </div>
-            <!-- Slide 4: 4 Precision Roles -->
-            <div class="spotlight-slide">
-              <div class="alassas-stage">
-                <div class="phone-mini">
-                  <img src="assets/screens/app-roles.png" alt="GDX-Connect User Roles">
-                </div>
-                <div class="alassas-callout">
-                  <span class="alassas-pill"><span>4 Roles</span></span>
-                  <p style="margin:0;font-size:14px;color:#e4e4e7;line-height:1.6" data-i18n="spot_ov_4">إدارة الصلاحيات للعائلة والموظفين والتقني من حساب المالك</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="spotlight-list" role="tablist">
-            <button type="button" class="spotlight-item active" role="tab">
-              <span class="spotlight-item__tag" data-i18n="spot_1_tag">ميزة رئيسية · العسّاس</span>
-              <span class="spotlight-item__title" data-i18n="spot_1_t">مكالمة فيديو بملء الشاشة عند رصد أي تسلّل — مع تحويل تلقائي للعائلة</span>
-              <span class="spotlight-item__body" data-i18n="spot_1_d">بدلاً من إشعار صامت يضيع بين الرسائل، يرن هاتفك كمكالمة حقيقية تعرض البث المباشر واسم الكاميرا. إذا لم تُجب خلال ثوانٍ، تنتقل المكالمة تلقائياً إلى أفراد عائلتك أو فريقك.</span>
-              <span class="spotlight-item__bar"></span>
-            </button>
-            <button type="button" class="spotlight-item" role="tab">
-              <span class="spotlight-item__tag" data-i18n="spot_2_tag">أمان الشبكة</span>
-              <span class="spotlight-item__title" data-i18n="spot_2_t">اتصال آمن بلا فتح بورتات (Port Forwarding) وبلا صندوق إضافي</span>
-              <span class="spotlight-item__body" data-i18n="spot_2_d">يتصل جهاز التسجيل تلقائياً بسيرفر المنصة دون تعريض شبكتك المنزلية أو التجارية للإنترنت، ودون الحاجة لشراء جهاز وسيط عند الزبون.</span>
-              <span class="spotlight-item__bar"></span>
-            </button>
-            <button type="button" class="spotlight-item" role="tab">
-              <span class="spotlight-item__tag" data-i18n="spot_3_tag">منظومة موحّدة</span>
-              <span class="spotlight-item__title" data-i18n="spot_3_t">كاميرات المراقبة ولوحة الإنذار في شاشة واحدة وبثلاث لغات</span>
-              <span class="spotlight-item__body" data-i18n="spot_3_d">يدعم مسجّلات Dahua وHikvision وUniview مع أنظمة إنذار Apollo، بواجهة عربية وفرنسية وإنجليزية واضحة تليق بامتلاك نظام احترافي.</span>
-              <span class="spotlight-item__bar"></span>
-            </button>
-            <button type="button" class="spotlight-item" role="tab">
-              <span class="spotlight-item__tag" data-i18n="spot_4_tag">إدارة الوصول</span>
-              <span class="spotlight-item__title" data-i18n="spot_4_t">أربع صلاحيات دقيقة: مالك، مسيّر، مشاهد، وتقني صيانة</span>
-              <span class="spotlight-item__body" data-i18n="spot_4_d">امنح عائلتك أو مدير محلك الصلاحية المناسبة فقط، واسمح للتقني بالصيانة دون المساس بخصوصيتك — مع إمكانية الإلغاء في أي لحظة.</span>
-              <span class="spotlight-item__bar"></span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: HORIZONTAL APP CAROUSEL (Mirrors Ajax "Explore Ajax products") -->
-    <section class="section reveal">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="section__title" data-i18n="car_h2">استعرض واجهة GDX-Connect الحقيقية</h2>
-          <p class="section__desc" data-i18n="car_sub">شاشات مصمّمة لسرعة الوصول، الوضوح الليلي، وفخرة التحكّم الكامل من هاتفك.</p>
-        </div>
-
-        <div class="carousel-wrap">
-          <div class="carousel-track" id="appCarousel">
-            <a href="features.html#cctv" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-live.png" alt="Live View"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_1_t">البث المباشر السريع</h3>
-              <p class="carousel-card__desc" data-i18n="car_1_d">شاهد الكاميرا بدقة قابلة للتكيّف مع لقطة سريعة وتسجيل فوري.</p>
-            </a>
-            <a href="features.html#cctv" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-home.png" alt="Devices Dashboard"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_2_t">لوحة الأجهزة والتسليح</h3>
-              <p class="carousel-card__desc" data-i18n="car_2_d">حالة كل كاميرا وجهاز تسجيل في نظرة واحدة مع شارة التسليح.</p>
-            </a>
-            <a href="features.html#cctv" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-playback.png" alt="24h Playback"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_3_t">تشغيل التسجيلات (24 ساعة)</h3>
-              <p class="carousel-card__desc" data-i18n="car_3_d">خط زمني ملوّن يفرّق بين التسجيل المستمر، الحركة، والإنذار.</p>
-            </a>
-            <a href="features.html#alarm" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-alarm.png" alt="Smart Alarm"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_4_t">تفاصيل الإنذار الذكي</h3>
-              <p class="carousel-card__desc" data-i18n="car_4_d">معرفة المنطقة والمستشعر وفتح الكاميرا المرتبطة بلمسة واحدة.</p>
-            </a>
-            <a href="features.html#cctv" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-grid.png" alt="Multi-cam Grid"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_5_t">عرض متعدد الكاميرات</h3>
-              <p class="carousel-card__desc" data-i18n="car_5_d">شبكة واضحة لمتابعة عدة زوايا في المحل أو المستودع معاً.</p>
-            </a>
-            <a href="features.html#roles" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-roles.png" alt="User Roles"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_6_t">إدارة المستخدمين والصلاحيات</h3>
-              <p class="carousel-card__desc" data-i18n="car_6_d">توزيع أدوار المالك والمسيّر والمشاهد والتقني بوضوح وأمان.</p>
-            </a>
-            <a href="solutions.html#shops" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-multisite.png" alt="Multi-site"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_7_t">تعدّد المواقع والأجهزة</h3>
-              <p class="carousel-card__desc" data-i18n="car_7_d">التنقل بين المحل والمخزن والمنزل بسهولة من نفس التطبيق.</p>
-            </a>
-            <a href="features.html#alarm" class="carousel-card">
-              <div class="carousel-card__media"><div class="device-frame"><img src="assets/screens/app-disarm.png" alt="Disarm Control"></div></div>
-              <h3 class="carousel-card__title" data-i18n="car_8_t">فك التسليح الآمن</h3>
-              <p class="carousel-card__desc" data-i18n="car_8_d">التحكّم في حالة الإنذار وفق صلاحية كل مستخدم.</p>
-            </a>
-          </div>
-          <div class="carousel-controls">
-            <button type="button" class="carousel-btn" id="carPrev" aria-label="Previous"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 3.5L5.5 8 10 12.5"/></svg></button>
-            <button type="button" class="carousel-btn" id="carNext" aria-label="Next"><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: 4-SQUARE "DISCOVER IN ACTION" (Exact Ajax 4-Col Grid) -->
-    <section class="section reveal">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="section__title" data-i18n="act_h2">اكتشف GDX-Connect على أرض الواقع</h2>
-          <p class="section__desc" data-i18n="act_sub">تعرّف على كيف تحمي المنصة منزلك، محلك، مستودعك، وتدعم عملك كمركّب محترف.</p>
-        </div>
-        <div class="action-grid">
-          <a href="solutions.html#homes" class="action-card">
-            <div class="action-card__media"><img src="assets/img/sol-home.jpg" alt="Homes & Villas"></div>
-            <h3 class="action-card__title"><span data-i18n="act_1_t">للمنازل والفيلات</span><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></h3>
-            <p class="action-card__sub" data-i18n="act_1_d">طمأنينة العائلة ومكالمة العسّاس الفورية ليلاً وأثناء السفر.</p>
-          </a>
-          <a href="solutions.html#shops" class="action-card">
-            <div class="action-card__media"><img src="assets/img/sol-shop.jpg" alt="Retail Shops"></div>
-            <h3 class="action-card__title"><span data-i18n="act_2_t">للمحلات التجارية</span><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></h3>
-            <p class="action-card__sub" data-i18n="act_2_d">متابعة المدخل والصندوق والمخزن من هاتفك في كل لحظة.</p>
-          </a>
-          <a href="solutions.html#warehouses" class="action-card">
-            <div class="action-card__media"><img src="assets/img/sol-warehouse.jpg" alt="Warehouses"></div>
-            <h3 class="action-card__title"><span data-i18n="act_3_t">للمستودعات والورشات</span><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></h3>
-            <p class="action-card__sub" data-i18n="act_3_d">تسليح محيطي، إنذار Apollo، وتعدّد المواقع في حساب واحد.</p>
-          </a>
-          <a href="partners.html" class="action-card">
-            <div class="action-card__media"><img src="assets/img/sol-partners.jpg" alt="Installers & Partners"></div>
-            <h3 class="action-card__title"><span data-i18n="act_4_t">للمركّبين وشركات الأمن</span><svg class="dir-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5L10.5 8 6 12.5"/></svg></h3>
-            <p class="action-card__sub" data-i18n="act_4_d">بوابة تقنية احترافية لخدمة زبائنك بلا تعقيد الشبكات.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 6: DUAL ACTION PANELS (Mirrors Ajax Purchase + Partner) -->
-    <section class="section reveal">
-      <div class="container">
-        <div class="dual-cta-grid">
-          <div class="cta-panel">
             <div>
-              <h2 class="cta-panel__title" data-i18n="cta_1_t">ابدأ مع GDX-Connect</h2>
-              <p class="cta-panel__desc" data-i18n="cta_1_d">تحقّق من توافق مسجّل الكاميرات أو نظام الإنذار لديك، واطلب عرضاً حياً عملياً على تجهيزاتك في الجزائر العاصمة أو الوادي.</p>
+              <h3 class="step-card__title" data-i18n="step1_title">حدث عند المدخل</h3>
+              <p class="step-card__desc" data-i18n="step1_desc">يسجّل النظام الحدث في سجل الأحداث مع التوقيت واسم الكاميرا.</p>
             </div>
-            <a href="contact.html" class="btn btn-primary" data-i18n="cta_1_btn">اطلب عرضاً حياً</a>
-          </div>
-          <div class="cta-panel">
+            <div class="step-card__screen">
+              <div class="phone-frame phone-frame--sm">
+                <img src="assets/screens/app-events.webp" alt="حدث عند المدخل في سجل الأحداث" width="412" height="797" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="step-card step-card--alarm">
+            <div class="step-card__top">
+              <span class="step-num">02</span>
+              <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+            </div>
             <div>
-              <h2 class="cta-panel__title" data-i18n="cta_2_t">الشراكة مع GDX-Connect</h2>
-              <p class="cta-panel__desc" data-i18n="cta_2_d">هل تعمل كمركّب كاميرات أو شركة أنظمة أمنية؟ انضم لشبكة شركائنا وقدّم لزبائنك تطبيقاً جزائرياً موحّداً للمراقبة والإنذار.</p>
+              <h3 class="step-card__title" data-i18n="step2_title">تنبيه باسم الكاميرا</h3>
+              <p class="step-card__desc" data-i18n="step2_desc">يصلك تنبيه واضح يحدّد الكاميرا المعنية مع معاينة للبث وزر الفتح.</p>
             </div>
-            <a href="partners.html" class="btn btn-white" data-i18n="cta_2_btn">انضم كشريك</a>
+            <div class="step-card__screen">
+              <div class="phone-frame phone-frame--sm">
+                <img src="assets/screens/app-alert.webp" alt="تنبيه باسم الكاميرا — كاميرا المدخل" width="560" height="1148" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__top">
+              <span class="step-num">03</span>
+              <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+            </div>
+            <div>
+              <h3 class="step-card__title" data-i18n="step3_title">فتح البث</h3>
+              <p class="step-card__desc" data-i18n="step3_desc">تفتح الكاميرا المعنية مباشرة لمتابعة ما يحدث والتحقق من الوضع.</p>
+            </div>
+            <div class="step-card__screen">
+              <div class="phone-frame phone-frame--sm">
+                <img src="assets/screens/app-live.webp" alt="فتح البث المباشر لكاميرا المدخل" width="412" height="797" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. APP INTERFACE TABS -->
+    <section class="section" id="app-preview">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow"><span data-i18n="app_eyebrow">واجهة التطبيق</span></span>
+          <h2 class="section__title" data-i18n="app_h2">ثلاث شاشات واضحة لمتابعة مكانك</h2>
+          <p class="section__desc" data-i18n="app_desc">اختر الشاشة لتطّلع على معاينة واجهة التطبيق: المشاهدة، التسجيلات، والإنذارات.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="شاشات معاينة واجهة التطبيق">
+          <button type="button" class="tab-btn" role="tab" id="tab-live" aria-selected="true" aria-controls="panel-live" tabindex="0" data-i18n="tab_live">المشاهدة</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-playback" aria-selected="false" aria-controls="panel-playback" tabindex="-1" data-i18n="tab_playback">التسجيلات</button>
+          <button type="button" class="tab-btn" role="tab" id="tab-alarms" aria-selected="false" aria-controls="panel-alarms" tabindex="-1" data-i18n="tab_alarms">الإنذارات</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-live" aria-labelledby="tab-live">
+          <div>
+            <h3 class="tab-panel__title" data-i18n="panel_live_h3">المشاهدة المباشرة من هاتفك</h3>
+            <p class="tab-panel__desc" data-i18n="panel_live_p">تابع كاميرات مكانك بدقة قابلة للتكيّف بين العرض العادي والعالي، مع أزرار واضحة للقطة والتحكم.</p>
+            <ul class="check-list">
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_live_b1">فتح الكاميرا مباشرة من الشاشة الرئيسية</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_live_b2">التبديل بين جودة SD وHD حسب سرعة الإنترنت</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_live_b3">واجهة داكنة مريحة للعين ليلًا ونهارًا</span></li>
+            </ul>
           </div>
+          <div class="tab-panel__visual">
+            <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+            <div class="phone-frame phone-frame--sm">
+              <img src="assets/screens/app-live.webp" alt="معاينة شاشة المشاهدة المباشرة" width="412" height="797" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-playback" aria-labelledby="tab-playback" hidden>
+          <div>
+            <h3 class="tab-panel__title" data-i18n="panel_play_h3">العودة إلى التسجيلات عبر خط زمني واضح</h3>
+            <p class="tab-panel__desc" data-i18n="panel_play_p">راجع ما حدث سابقًا عبر خط زمني يفرّق بالألوان بين التسجيل المستمر وأحداث الحركة والإنذار.</p>
+            <ul class="check-list">
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_play_b1">اختيار اليوم والساعة بسهولة</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_play_b2">تمييز أحداث الحركة والإنذار على الخط الزمني</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_play_b3">الوصول السريع إلى مقاطع الأحداث المسجّلة</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel__visual">
+            <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+            <div class="phone-frame phone-frame--sm">
+              <img src="assets/screens/app-playback.webp" alt="معاينة شاشة التسجيلات" width="412" height="797" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-alarms" aria-labelledby="tab-alarms" hidden>
+          <div>
+            <h3 class="tab-panel__title" data-i18n="panel_alarm_h3">سجل الإنذارات والأحداث المرتبط بالكاميرات</h3>
+            <p class="tab-panel__desc" data-i18n="panel_alarm_p">كل تنبيه أو حركة يظهر في قائمة مرتّبة باسم الكاميرا والوقت، لترجع مباشرة إلى المشهد المعني.</p>
+            <ul class="check-list">
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_alarm_b1">تصفية الأحداث حسب الحركة أو الشخص أو الإنذار</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_alarm_b2">معرفة الكاميرا والموقع من أول نظرة</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="panel_alarm_b3">الانتقال من التنبيه إلى الكاميرا المرتبطة</span></li>
+            </ul>
+          </div>
+          <div class="tab-panel__visual">
+            <span class="mockup-caption" data-i18n="mockup_caption">معاينة واجهة التطبيق</span>
+            <div class="phone-frame phone-frame--sm">
+              <img src="assets/screens/app-events.webp" alt="معاينة شاشة الإنذارات والأحداث" width="412" height="797" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SOLUTIONS -->
+    <section class="section section--alt" id="solutions">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow"><span data-i18n="sol_eyebrow">الحلول حسب الموقع</span></span>
+          <h2 class="section__title" data-i18n="sol_h2">مصمّم لواقع المنزل والمحل والمستودع</h2>
+          <p class="section__desc" data-i18n="sol_desc">سواء كنت تتابع منزلك أو نشاطك التجاري، يجمع التطبيق كاميراتك في مكان واحد.</p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="sol-card">
+            <div class="sol-card__media">
+              <img src="assets/img/sol-home.webp" alt="المنزل" width="960" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="sol-card__body">
+              <h3 class="sol-card__title" data-i18n="sol_home_t">المنزل</h3>
+              <p class="sol-card__desc" data-i18n="sol_home_d">متابعة المدخل والساحة والتأكد من سلامة البيت أثناء الغياب أو السفر.</p>
+            </div>
+          </article>
+
+          <article class="sol-card">
+            <div class="sol-card__media">
+              <img src="assets/img/sol-shop.webp" alt="المحل" width="960" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="sol-card__body">
+              <h3 class="sol-card__title" data-i18n="sol_shop_t">المحل</h3>
+              <p class="sol-card__desc" data-i18n="sol_shop_d">متابعة المدخل والصندوق والمخزن من نفس التطبيق.</p>
+            </div>
+          </article>
+
+          <article class="sol-card">
+            <div class="sol-card__media">
+              <img src="assets/img/sol-warehouse.webp" alt="المستودع" width="960" height="960" loading="lazy" decoding="async">
+            </div>
+            <div class="sol-card__body">
+              <h3 class="sol-card__title" data-i18n="sol_wh_t">المستودع</h3>
+              <p class="sol-card__desc" data-i18n="sol_wh_d">مراقبة البوابة ومنطقة التفريغ والمخزون من شاشة واحدة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMPATIBILITY -->
+    <section class="section" id="compatibility">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow"><span data-i18n="compat_eyebrow">التوافق وفحص التجهيزات</span></span>
+          <h2 class="section__title" data-i18n="compat_h2">تحقّق من موديل مسجّلك أو نظام الإنذار قبل التفعيل</h2>
+          <p class="section__desc" data-i18n="compat_desc">نعتمد التحقق العملي من الموديل والفيرموير قبل أي وعد بالتشغيل.</p>
+        </div>
+
+        <div class="compat-grid">
+          <div class="card card--verified">
+            <span class="badge badge--ok" data-i18n="compat_verified_badge">المجرّب فعلياً على جهاز حقيقي</span>
+            <h3 class="card__title" data-i18n="compat_verified_t">ما تم اختباره على مسجّل فعلي</h3>
+            <p class="card__desc" data-i18n="compat_verified_p">تم التحقق عملياً من البث المباشر (SD وHD) على مسجّلات Dahua الداعمة لميزة Auto Register عبر تطبيق أندرويد، دون الحاجة إلى فتح بورتات (Port Forwarding) على راوتر الزبون.</p>
+            <ul class="check-list">
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_verified_b1">مسجّلات Dahua الداعمة لـ Auto Register (بث مباشر SD/HD)</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_verified_b2">اتصال صادر من المسجّل دون فتح منافذ على الراوتر</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_verified_b3">تطبيق Android — أما باقي الموديلات وأنظمة الإنذار فتخضع للفحص قبل التأكيد</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="badge badge--neutral" data-i18n="compat_check_badge">كيف تتحقق من جهازك</span>
+            <h3 class="card__title" data-i18n="compat_check_t">كيف تجد موديل المسجّل أو لوحة الإنذار</h3>
+            <p class="card__desc" data-i18n="compat_check_p">أرسل لنا الماركة والموديل عند طلب العرض الحي وسنؤكد لك التوافق قبل أي خطوة.</p>
+            <ul class="check-list">
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_check_b1">انظر إلى الملصق الموجود أسفل أو خلف جهاز التسجيل أو لوحة الإنذار</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_check_b2">أو افتح قائمة معلومات النظام (System Info) في شاشة المسجّل</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span data-i18n="compat_check_b3">باقي الماركات والوظائف تخضع لطلب فحص التوافق الفعلي على موديلك</span></li>
+            </ul>
+            <div style="margin-top:22px">
+              <a href="#demo" class="btn btn-secondary" data-i18n="compat_cta">اطلب فحص التوافق وعرضًا حيًا</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LIVE DEMO REQUEST -->
+    <section class="section section--alt" id="demo">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--alarm"><span class="dot-red"></span><span data-i18n="demo_eyebrow">طلب عرض حي</span></span>
+          <h2 class="section__title" data-i18n="demo_h2">اطلب عرضًا حيًا على تجهيزاتك</h2>
+          <p class="section__desc" data-i18n="demo_desc">أرسل بياناتك وموديل جهازك إن كان معروفًا، لنرتّب لك عرضًا عمليًا يناسب تجهيزاتك.</p>
+        </div>
+
+        <div class="demo-grid">
+          <div class="card">
+            <h3 class="card__title" data-i18n="demo_next_t">ماذا يحدث بعد إرسال الطلب؟</h3>
+            <ul class="next-steps">
+              <li><span class="next-steps__n">1</span><span data-i18n="demo_next_1">نراجع نوع التجهيز وموديل المسجّل أو نظام الإنذار للتحقق من التوافق.</span></li>
+              <li><span class="next-steps__n">2</span><span data-i18n="demo_next_2">نتواصل معك عبر الهاتف أو البريد لتأكيد إمكانية التشغيل على تجهيزاتك.</span></li>
+              <li><span class="next-steps__n">3</span><span data-i18n="demo_next_3">نرتّب معك عرضًا حيًا عمليًا قبل اتخاذ أي قرار.</span></li>
+            </ul>
+          </div>
+          
+          <form class="form-card" data-lead-form="home" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="home-name" data-i18n="form_name">الاسم</label>
+                <input class="form-input" id="home-name" name="name" type="text" required autocomplete="name" placeholder="الاسم الكامل" data-i18n-placeholder="form_name_ph">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-phone" data-i18n="form_phone">الهاتف</label>
+                <input class="form-input" id="home-phone" name="phone" type="tel" required autocomplete="tel" placeholder="مثال: 05XX XX XX XX" data-i18n-placeholder="form_phone_ph">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-wilaya" data-i18n="form_wilaya">الولاية</label>
+                <select class="form-input" id="home-wilaya" name="wilaya">
+                  <option value="الجزائر العاصمة" data-i18n="form_wilaya_algiers">الجزائر العاصمة</option>
+                  <option value="الوادي" data-i18n="form_wilaya_eloued">الوادي</option>
+                  <option value="ولاية أخرى" data-i18n="form_wilaya_other">ولاية أخرى</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="home-equip" data-i18n="form_equip">نوع التجهيز أو الموديل (اختياري)</label>
+                <input class="form-input" id="home-equip" name="equipment" type="text" placeholder="مثال: Dahua XVR أو نظام إنذار" data-i18n-placeholder="form_equip_ph">
+              </div>
+            </div>
+            <div style="margin-top:20px">
+              <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال طلب العرض الحي</button>
+            </div>
+            <p class="form-note" data-i18n="demo_safety">لا تشارك كلمات مرور المسجّل أو بيانات الدخول في النموذج — يكفي اسم الماركة والموديل فقط.</p>
+            <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <div id="siteFooterMount"></div>
-  <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>
