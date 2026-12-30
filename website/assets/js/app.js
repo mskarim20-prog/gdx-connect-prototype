@@ -315,6 +315,37 @@
     `;
   }
 
+  
+  function isolateLatin(root) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    const re = /[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ0-9@._+\-]*(?:(?:\s*[·+\/×]\s*|\s+)[A-Za-zÀ-ÿ0-9][A-Za-zÀ-ÿ0-9@._+\-]*)*/g;
+    for (const node of nodes) {
+      const parent = node.parentElement;
+      if (!parent) continue;
+      if (parent.closest("bdi, script, style, textarea, .brand-logo__text")) continue;
+      const text = node.nodeValue;
+      if (!text || !/[A-Za-z]/.test(text)) continue;
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      let m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        const bdi = document.createElement("bdi");
+        bdi.setAttribute("dir", "ltr");
+        bdi.className = "ltr-iso";
+        bdi.textContent = m[0];
+        frag.appendChild(bdi);
+        last = m.index + m[0].length;
+      }
+      if (last === 0) continue;
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      parent.replaceChild(frag, node);
+    }
+  }
+
   function applyLang(lang) {
     const dict = window.GDX_I18N[lang] || window.GDX_I18N.ar;
     document.documentElement.lang = lang;
@@ -339,6 +370,7 @@
     document.querySelectorAll("[data-set-lang]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
     });
+    if (dict._dir === "rtl") isolateLatin(document.body);
   }
 
   function initShell() {

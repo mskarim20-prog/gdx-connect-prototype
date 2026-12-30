@@ -34,13 +34,13 @@
             </div>
             <div class="info-card">
               <div class="info-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-              <h3 class="info-card__title">التواجد الميداني</h3>
-              <p class="info-card__desc">فرق فحص التوافق والعرض الحي متوفرة في الجزائر العاصمة وولاية الوادي.</p>
+              <h3 class="info-card__title" data-i18n="ct_presence_t">التواجد الميداني</h3>
+              <p class="info-card__desc" data-i18n="ct_presence_d">فرق فحص التوافق والعرض الحي متوفرة في الجزائر العاصمة وولاية الوادي.</p>
             </div>
             <div class="info-card">
               <div class="info-card__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-              <h3 class="info-card__title">ملاحظة أمان مهمة</h3>
-              <p class="info-card__desc">لا تشارك أبداً كلمات مرور مسجّلك أو بيانات دخولك عبر نماذج الإنترنت — يكفينا اسم الماركة والموديل فقط.</p>
+              <h3 class="info-card__title" data-i18n="ct_safety_t">ملاحظة أمان مهمة</h3>
+              <p class="info-card__desc" data-i18n="ct_safety_d">لا تشارك أبداً كلمات مرور مسجّلك أو بيانات دخولك عبر نماذج الإنترنت — يكفينا اسم الماركة والموديل فقط.</p>
             </div>
           </div>
 
@@ -48,32 +48,32 @@
             <div class="form-grid">
               <div class="form-group">
                 <label class="form-label" data-i18n="form_name">الاسم الكامل</label>
-                <input type="text" class="form-control" required placeholder="الاسم واللقب">
+                <input type="text" class="form-control" required placeholder="الاسم واللقب" data-i18n-placeholder="ph_name">
               </div>
               <div class="form-group">
                 <label class="form-label" data-i18n="form_wilaya">الولاية</label>
                 <select class="form-control">
-                  <option>الجزائر العاصمة</option>
-                  <option>الوادي</option>
-                  <option>ولاية أخرى</option>
+                  <option data-i18n="opt_algiers">الجزائر العاصمة</option>
+                  <option data-i18n="opt_eloued">الوادي</option>
+                  <option data-i18n="opt_other">ولاية أخرى</option>
                 </select>
               </div>
               <div class="form-group">
                 <label class="form-label" data-i18n="form_type">نوع المكان</label>
                 <select class="form-control">
-                  <option>محل تجاري + مخزن</option>
-                  <option>منزل / فيلا</option>
-                  <option>مستودع / ورشة</option>
-                  <option>مكتب / شركة</option>
+                  <option data-i18n="opt_shop">محل تجاري + مخزن</option>
+                  <option data-i18n="opt_home">منزل / فيلا</option>
+                  <option data-i18n="opt_wh">مستودع / ورشة</option>
+                  <option data-i18n="opt_office">مكتب / شركة</option>
                 </select>
               </div>
               <div class="form-group">
                 <label class="form-label" data-i18n="form_device">ماركة وموديل المسجّل / الإنذار</label>
-                <input type="text" class="form-control" required placeholder="مثال: Dahua XVR5108 / Apollo">
+                <input type="text" class="form-control" required placeholder="مثال: Dahua XVR5108 / Apollo" data-i18n-placeholder="ph_device">
               </div>
               <div class="form-group form-group--full">
                 <label class="form-label" data-i18n="form_msg">تفاصيل إضافية (اختياري)</label>
-                <textarea class="form-control" rows="4" placeholder="عدد الكاميرات أو المواقع، هل يوجد نظام إنذار..."></textarea>
+                <textarea class="form-control" rows="4" placeholder="عدد الكاميرات أو المواقع، هل يوجد نظام إنذار..." data-i18n-placeholder="ph_msg"></textarea>
               </div>
             </div>
             <div style="margin-top:22px">
