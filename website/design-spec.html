@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>دليل التصميم المرجعي للمطوّر (منصف) | GDX-Connect</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/gdx-shield.svg">
+  <link rel="icon" type="image/png" href="assets/brand/gdx-shield.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-title-key="ft_dev_link">
+  <div id="siteHeaderMount"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero__eyebrow"><span class="hero__eyebrow-dot"></span><span>Developer Handoff · Moncef</span></div>
+        <h1 class="page-hero__title">دليل التصميم المرجعي للمطوّر (منصف)</h1>
+        <p class="page-hero__desc">مرجع تقني وبصري كامل للألوان، الخطوط، التباعد، المكوّنات، وخريطة الأقسام المستلهمة من ajax.systems لبناء الموقع الرسمي لـ GDX-Connect.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title" style="margin-bottom:22px">1. لوحة الألوان (Color Tokens)</h2>
+        <div class="swatch-grid" style="margin-bottom:56px">
+          <div class="swatch"><div class="swatch__color" style="background:#000000"></div><div class="swatch__meta"><strong>Canvas Black</strong><br><code>#000000 · --bg-canvas</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#0d0d10"></div><div class="swatch__meta"><strong>Elevated Surface</strong><br><code>#0D0D10 · --bg-elevated</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#121216"></div><div class="swatch__meta"><strong>Card Surface</strong><br><code>#121216 · --bg-card</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#e11d2e"></div><div class="swatch__meta"><strong>GDX Crimson Accent</strong><br><code>#E11D2E · --accent</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#f43f5e"></div><div class="swatch__meta"><strong>Accent Hover</strong><br><code>#F43F5E · --accent-hover</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#f5f5f7"></div><div class="swatch__meta"><strong>Primary Text</strong><br><code>#F5F5F7 · --text-primary</code></div></div>
+          <div class="swatch"><div class="swatch__color" style="background:#a1a1aa"></div><div class="swatch__meta"><strong>Secondary Text</strong><br><code>#A1A1AA · --text-secondary</code></div></div>
+        </div>
+
+        <h2 class="section__title" style="margin-bottom:18px">2. الخطوط والأحجام (Typography Scale)</h2>
+        <div class="info-card" style="margin-bottom:56px;overflow-x:auto">
+          <table class="spec-table">
+            <thead><tr><th>Role</th><th>Font Family</th><th>Size / Weight</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>Arabic UI &amp; Body</td><td><code>IBM Plex Sans Arabic</code></td><td>16px / 400–600</td><td>Default RTL (<code>dir="rtl"</code>)</td></tr>
+              <tr><td>Latin / EN / FR</td><td><code>Space Grotesk</code></td><td>16px / 300–700</td><td>Wide tracking on Hero H1 (<code>0.14em</code>)</td></tr>
+              <tr><td>Hero H1</td><td>Display</td><td><code>clamp(2.15rem, 4.2vw, 3.25rem)</code> · 300</td><td>Mirrors Ajax <code>RULE YOUR SPACE</code></td></tr>
+              <tr><td>Section H2</td><td>Heading</td><td><code>clamp(1.65rem, 2.5vw, 2.15rem)</code> · 500</td><td>Centered with 48px bottom margin</td></tr>
+              <tr><td>Card Title</td><td>Heading</td><td>16px–20px · 500</td><td>High contrast <code>#FFFFFF</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="section__title" style="margin-bottom:18px">3. خريطة أقسام الصفحة الرئيسية (Ajax 1:1 Mapping)</h2>
+        <div class="info-card" style="margin-bottom:56px;overflow-x:auto">
+          <table class="spec-table">
+            <thead><tr><th>#</th><th>Ajax.systems Section</th><th>GDX-Connect Equivalent</th><th>Key Component</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>Utility Bar + Sticky Header + Mega Menu</td><td>Country DZ + Live AR/FR/EN Switcher + Logo + White Pill CTA</td><td><code>.utility-bar</code>, <code>.site-header</code>, <code>.mega-menu</code></td></tr>
+              <tr><td>1</td><td>Hero Title + Subtitle + Green Pill CTA</td><td>«سيطر على مكانك» + Al-Assas Pitch + Crimson Pill CTA</td><td><code>.hero</code>, <code>.btn-primary</code></td></tr>
+              <tr><td>2</td><td>4-Card Asymmetric Bento Grid (3-col)</td><td>Al-Assas (tall) · Live CCTV (top) · 4 Roles (bottom) · Apollo Alarm (tall)</td><td><code>.bento-grid</code> (<code>1fr 1.28fr 1fr</code>)</td></tr>
+              <tr><td>3</td><td>Latest News Interactive Split</td><td>4 Core Capabilities + animated red progress bar + live phone stage</td><td><code>.spotlight-grid</code>, <code>.alassas-stage</code></td></tr>
+              <tr><td>4</td><td>Explore Products Carousel</td><td>8 Real GDX-Connect App Screens in matte-black device frames</td><td><code>.carousel-track</code>, <code>.device-frame</code></td></tr>
+              <tr><td>5</td><td>Discover in Action (4 Squares)</td><td>Homes · Shops · Warehouses · Installer Partners</td><td><code>.action-grid</code> (<code>repeat(4, 1fr)</code>)</td></tr>
+              <tr><td>6</td><td>Dual Bottom CTA Panels</td><td>Start with GDX-Connect (Red CTA) + Partner (White CTA)</td><td><code>.dual-cta-grid</code>, <code>.cta-panel</code></td></tr>
+              <tr><td>7</td><td>5-Col Dark Footer + Contact + Legal</td><td>5 Columns + <code>gdxconnect.dz@gmail.com</code> + Back-to-top</td><td><code>.site-footer</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="section__title" style="margin-bottom:18px">4. قواعد تنفيذ مهمة للمطوّر</h2>
+        <div class="info-card">
+          <ul class="check-list" style="margin-top:0">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>استعمل CSS Logical Properties (<code>margin-inline</code>, <code>inset-inline-start</code>) لضمان تبديل سلس بين RTL وLTR بدون كسر محاذاة.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>الحد الأقصى لعرض المحتوى <code>1360px</code>، والتباعد بين الأقسام <code>80px</code> على الحاسوب و<code>54px</code> على الهاتف.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>حواف البطاقات <code>12px</code>–<code>16px</code> بحدود شعرية <code>rgba(255,255,255,0.12)</code> بدون ظلال ثقيلة.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>جميع صور الاستوديو والشاشات محفوظة في <code>assets/img/</code> و<code>assets/screens/</code> و<code>assets/brand/</code>.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

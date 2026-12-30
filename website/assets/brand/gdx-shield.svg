@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 9 300 300" width="1024" height="1024" role="img" aria-label="Shield check 3D">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16253E"/><stop offset=".4" stop-color="#111D34"/><stop offset="1" stop-color="#07132A"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C8C9C"/><stop offset=".12" stop-color="#46566A"/><stop offset=".35" stop-color="#1D2E45" stop-opacity=".7"/><stop offset="1" stop-color="#050D1E" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="82" y1="66" x2="262" y2="190"><stop offset="0" stop-color="#D8403F"/><stop offset=".22" stop-color="#CB2628"/><stop offset=".5" stop-color="#B51318"/><stop offset=".78" stop-color="#97070D"/><stop offset="1" stop-color="#86050B"/></linearGradient>
+    <linearGradient id="low" gradientUnits="userSpaceOnUse" x1="0" y1="120" x2="0" y2="283"><stop offset="0" stop-color="#5E0208" stop-opacity="0"/><stop offset=".6" stop-color="#5E0208" stop-opacity=".38"/><stop offset="1" stop-color="#5E0208" stop-opacity=".42"/></linearGradient>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="85" y1="50" x2="265" y2="250"><stop offset="0" stop-color="#FF8A84" stop-opacity=".95"/><stop offset=".35" stop-color="#F0484A" stop-opacity=".7"/><stop offset=".65" stop-color="#C4202A" stop-opacity=".6"/><stop offset="1" stop-color="#4A0006" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0D17"/><stop offset="1" stop-color="#0C1428"/></linearGradient>
+    <linearGradient id="ringEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A0308"/><stop offset=".55" stop-color="#7A0A12" stop-opacity=".5"/><stop offset="1" stop-color="#D8323A" stop-opacity=".75"/></linearGradient>
+    <radialGradient id="dome" gradientUnits="userSpaceOnUse" cx="152" cy="118" r="98"><stop offset="0" stop-color="#E23A3C"/><stop offset=".3" stop-color="#C8202A"/><stop offset=".65" stop-color="#9A0A12"/><stop offset="1" stop-color="#6A0207"/></radialGradient>
+    <linearGradient id="domeEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8F88" stop-opacity=".85"/><stop offset=".45" stop-color="#E0383E" stop-opacity=".25"/><stop offset="1" stop-color="#3C0004" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="chk" gradientUnits="userSpaceOnUse" x1="150" y1="130" x2="190" y2="178"><stop offset="0" stop-color="#F6E9E5"/><stop offset="1" stop-color="#CDB1AC"/></linearGradient>
+    <filter id="b1" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="b3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="b8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+    <path id="tile" d="M175.500 12C286 12 321 50 321 159S286 306 175.500 306 30 268 30 159 65 12 175.500 12Z"/>
+    <path id="shield" d="M175 33C197 55 230 68 263 71Q271 71.500 271 79V130C269 200 228 241 175 283C122 241 80 200 78 130V79Q78 71.500 86 71C120 68 153 55 175 33Z"/>
+    <clipPath id="ct"><use href="#tile"/></clipPath>
+    <clipPath id="cs"><use href="#shield"/></clipPath>
+    <clipPath id="cd"><circle cx="172" cy="153" r="50"/></clipPath>
+  </defs>
+  <use href="#tile" fill="url(#bg)"/>
+  <g clip-path="url(#ct)">
+    <use href="#shield" transform="translate(3 9)" fill="#01050E" opacity=".75" filter="url(#b3)"/>
+    <use href="#tile" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+  <use href="#shield" fill="url(#face)"/>
+  <use href="#shield" fill="url(#low)"/>
+  <g clip-path="url(#cs)">
+    <ellipse cx="100" cy="86" rx="34" ry="17" fill="#FF7A70" opacity=".32" filter="url(#b8)"/>
+    <use href="#shield" fill="none" stroke="url(#bevel)" stroke-width="5" filter="url(#b1)"/>
+    <use href="#shield" fill="none" stroke="url(#bevel)" stroke-width="1.600"/>
+  </g>
+  <circle cx="172" cy="153" r="63" fill="url(#ring)" stroke="url(#ringEdge)" stroke-width="1.500"/>
+  <circle cx="174" cy="158" r="50" fill="#000" opacity=".6" filter="url(#b1)"/>
+  <circle cx="172" cy="153" r="50" fill="url(#dome)"/>
+  <g clip-path="url(#cd)">
+    <circle cx="172" cy="153" r="50" fill="none" stroke="url(#domeEdge)" stroke-width="4" filter="url(#b1)"/>
+  </g>
+  <path d="M149 153L167.500 171L199 135" transform="translate(2 4)" fill="none" stroke="#3A0004" stroke-opacity=".7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#b1)"/>
+  <path d="M149 153L167.500 171L199 135" fill="none" stroke="url(#chk)" stroke-width="9.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
